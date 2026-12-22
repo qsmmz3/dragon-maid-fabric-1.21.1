@@ -4,7 +4,7 @@
 > **原作者**：别思丶
 > **本仓库**：基于原作者 1.2.9 内容移植的 **Minecraft 1.21.1 / Fabric** 非官方版本。原作者已授权本移植免费公开。
 
-> **制作**：本移植的代码实现、构建调试与文档由 AI 助手 **DeepSeek** 制作；**EvenFlowInShipGirl** 负责测试、发布与维护。
+> **制作**：本移植由 AI 助手 **DeepSeek** 制作。
 
 - 原模组（CurseForge）：<https://www.curseforge.com/minecraft/mc-mods/iaf-dragon-maid-companion>
 - 原作者 B 站主页：<https://space.bilibili.com/7978973>
@@ -97,8 +97,8 @@ gradlew.bat build
 - 本移植已获得原作者许可，**免费公开发布**（授权对话截图见 [docs/authorization/](docs/authorization/README.md)）。请保留原作者署名及原模组链接，不要收费或声称为官方版本。完整条款见 [LICENSE.md](LICENSE.md)。
 - 特别感谢原作者 **别思丶** 以及 B 站主页：<https://space.bilibili.com/7978973>
 - 感谢 Ice and Fire Community Edition、GeckoLib、Patchouli、Forge Config API Port、Fabric 及其社区的前置与工具。
-- 移植制作：**DeepSeek**（AI 编程助手）；测试、发布与维护：**EvenFlowInShipGirl**。
+- 移植制作：**DeepSeek**（AI 编程助手）。
 
 ## English summary
 
-Unofficial **Minecraft 1.21.1 / Fabric** port of *IAF: Dragon Maid Companion* by **别思丶**, based on version 1.2.9. Released for free with the original author's permission. Original mod: <https://www.curseforge.com/minecraft/mc-mods/iaf-dragon-maid-companion>. Requires Ice and Fire Community Edition (Fabric 2.0-beta.15) with Uranus/Jupiter, GeckoLib, Patchouli, Forge Config API Port, and Fabric API. Third-party dependencies are not bundled. Ported by AI assistant DeepSeek; tested, published and maintained by EvenFlowInShipGirl.
+Unofficial **Minecraft 1.21.1 / Fabric** port of *IAF: Dragon Maid Companion* by **别思丶**, based on version 1.2.9. Released for free with the original author's permission. Original mod: <https://www.curseforge.com/minecraft/mc-mods/iaf-dragon-maid-companion>. Requires Ice and Fire Community Edition (Fabric 2.0-beta.15) with Uranus/Jupiter, GeckoLib, Patchouli, Forge Config API Port, and Fabric API. Third-party dependencies are not bundled. Ported by AI assistant DeepSeek.
