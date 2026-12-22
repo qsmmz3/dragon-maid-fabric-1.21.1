@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "dragonmaid",
+  "version": "1.2.0-beta.4-fabric.1",
+  "name": "Dragon Maid",
+  "description": "An Ice and Fire expansion mod focused on humanoid dragons. Unofficial Fabric 1.21.1 port of IAF: Dragon Maid Companion by 别思丶.",
+  "authors": ["EvenFlowInShipGirl", "别思丶 (原作者)"],
+  "license": "LicenseRef-IAF-Dragon-Maid-Companion-Unofficial-Port",
+  "icon": "dragonmaid.png",
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/iaf-dragon-maid-companion",
+    "bilibili": "https://space.bilibili.com/7978973"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.dragonmaid.fabric.DragonMaidFabric"],
+    "client": ["com.example.dragonmaid.fabric.DragonMaidFabricClient"]
+  },
+  "mixins": [
+    {"config": "dragonmaid.mixins.json"}
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "iceandfire": "*",
+    "geckolib": ">=4.8.3",
+    "patchouli": "*",
+    "forgeconfigapiport": "*"
+  }
+}

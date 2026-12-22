@@ -1,0 +1,39 @@
+# Build output
+build/
+out/
+.gradle/
+
+# Run directories and logs
+run/
+run-*/
+*.log
+*.log.*
+build-jar.log
+build-log.txt
+build-out.txt
+compile-err.txt
+compile.log
+errors.txt
+errors2.txt
+run-server.log
+crash-reports/
+PROGRESS.md
+
+# Local third-party dependencies (not redistributed)
+libs/*.jar
+libs/stubs/
+!libs/README.md
+
+# Backups and local artifacts
+*.bak
+*.jar.bak
+*.class
+
+# IDE / OS
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+Thumbs.db
+.DS_Store

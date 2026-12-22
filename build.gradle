@@ -1,0 +1,52 @@
+plugins {
+    id 'fabric-loom' version '1.10-SNAPSHOT'
+}
+version = project.mod_version
+group = project.maven_group
+base {
+    archivesName = project.archives_base_name
+}
+repositories {
+    maven { name = 'Fabric'; url = 'https://maven.fabricmc.net/' }
+    maven { name = 'GeckoLib'; url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }
+    maven { name = 'BlameJared'; url = 'https://maven.blamejared.com' }
+    mavenCentral()
+}
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+    modImplementation files("libs/iceandfire-ce-2.0-beta.15-fabric.jar")
+    modImplementation files("libs/uranus-2.4.1-1.21.1-fabric.jar")
+    modImplementation files("libs/jupiter-2.3.7-1.21.1-fabric.jar")
+    modImplementation files("libs/geckolib-fabric-1.21.1-4.8.3.jar")
+    modImplementation files("libs/Patchouli-1.21.1-92-FABRIC.jar")
+    modImplementation files("libs/fiber-0.23.0-2.jar")
+    modImplementation files("libs/iaf-integration-fabric-0.2.jar")
+    modImplementation files("libs/architectury-13.0.11-fabric.jar")
+    modImplementation files("libs/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar")
+    compileOnly files("libs/night-config-core-3.8.0.jar")
+    compileOnly files("libs/architectury-stubs.jar")
+}
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+    it.options.encoding = 'UTF-8'
+    it.options.compilerArgs += ['-Xmaxerrs', '8000']
+    it.exclude 'com/example/dragonmaid/gametest/**'
+    it.exclude 'com/example/dragonmaid/compat/jade/**'
+    it.exclude 'com/example/dragonmaid/compat/jei/**'
+    it.exclude 'com/example/dragonmaid/mixin/client/ForgeConfigFileLabelMixin.java'
+    it.exclude 'com/example/dragonmaid/mixin/client/ForgeConfigScreenLanguageMixin.java'
+    it.exclude 'com/example/dragonmaid/mixin/client/ForgeConfigSelectionMixin.java'
+    it.exclude 'com/example/dragonmaid/learning/KnowledgeBalanceMigration.java'
+    it.exclude 'com/example/dragonmaid/mixin/MiniatureTerrainBreathMixin.java'
+    it.exclude 'com/example/dragonmaid/mixin/PerchReleaseMessageMixin.java'
+}
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+jar {
+    from('LICENSE.md') { rename { "${it}_${project.archives_base_name}" } }
+}
