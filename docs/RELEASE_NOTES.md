@@ -56,4 +56,4 @@
 
 感谢 Ice and Fire Community Edition、GeckoLib、Patchouli、Forge Config API Port、Fabric 以及社区前置与工具的作者。
 
-移植与维护：**EvenFlowInShipGirl**。
+制作：**EvenFlowInShipGirl**；AI 辅助开发：**DeepSeek**。
