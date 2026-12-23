@@ -2,8 +2,14 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    { "item": "minecraft:book" },
-    { "item": "iceandfire:manuscript" }
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "iceandfire:manuscript"
+    }
   ],
-  "result": { "id": "dragonmaid:dragon_maid_guide" }
+  "result": {
+    "id": "dragonmaid:dragon_maid_guide"
+  }
 }

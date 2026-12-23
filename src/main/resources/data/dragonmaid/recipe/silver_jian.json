@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  B",
+    "GB ",
+    "HG "
+  ],
+  "key": {
+    "B": {
+      "tag": "c:ingots/silver"
+    },
+    "G": [
+      {
+        "item": "iceandfire:silver_nugget"
+      },
+      {
+        "tag": "c:nuggets/silver"
+      }
+    ],
+    "H": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "dragonmaid:silver_jian"
+  }
+}

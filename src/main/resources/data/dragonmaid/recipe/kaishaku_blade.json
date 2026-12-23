@@ -1,10 +1,20 @@
 {
   "type": "dragonmaid:kaishaku_blade",
   "category": "misc",
-  "pattern": [" B", "S "],
+  "pattern": [
+    " B",
+    "S "
+  ],
   "key": {
-    "B": { "item": "iceandfire:dragonbone" },
-    "S": { "tag": "iceandfire:scales/dragon" }
+    "B": {
+      "item": "iceandfire:dragonbone"
+    },
+    "S": {
+      "tag": "iceandfire:scales/dragon"
+    }
   },
-  "result": { "id": "dragonmaid:kaishaku_blade", "count": 1 }
+  "result": {
+    "id": "dragonmaid:kaishaku_blade",
+    "count": 1
+  }
 }
